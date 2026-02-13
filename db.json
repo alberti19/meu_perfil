@@ -1,0 +1,16 @@
+{
+  "meu_perfil": {
+    "nome": "Ellison de Lara Alberti",
+    "idade": 16 
+},
+  "endereco": {
+    "rua": "Rua Augusto Mucelin",
+    "bairro": "Centro",
+    "cep": "83648000"
+  },
+  "escolaridade": {
+    "escola": "Otalipio",
+    "curso": "DS",
+    "conclusao": "2026"
+  }
+}
